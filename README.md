@@ -122,8 +122,8 @@ portfolio/
 
 | entrega | pedidos | reseña promedio |
 |---|---|---|
-| a tiempo | 89.451 | COMPLETAR |
-| tardío | 6.381 | COMPLETAR |
+| a tiempo | 89.451 | 4.29 |
+| tardío | 6.381 | 2.27 |
 
 Alrededor del 6,7% de los pedidos llegó tarde. COMPLETAR con la conclusión: diferencia de puntaje entre ambos grupos.
 
